@@ -1,0 +1,33 @@
+# данные
+data/
+*.gz
+*.tar.gz
+*.zip
+*.csv
+*.parquet
+
+# окружение
+.venv/
+venv/
+env/
+.env
+
+# кеши
+pycache/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+catboost_info/
+.DS_Store
+
+# тяжелые файлы и веса моделей
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.cbm
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.joblib
