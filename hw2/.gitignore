@@ -13,7 +13,7 @@ env/
 .env
 
 # кеши
-pycache/
+__pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .cache/
